@@ -93,7 +93,7 @@
 > • Claude Code (CLI): `git clone` into ~/.claude/skills/
 > • Customize: edit SKILL.md, send a PR
 >
-> 🔗 github.com/josiezhang1130-art/say-less
+> 🔗 github.com/josiezhangruo/say-less
 
 ---
 
@@ -117,7 +117,7 @@
 >
 > Try it. Fork it. Tell me what doesn't land.
 >
-> 🔗 github.com/josiezhang1130-art/say-less
+> 🔗 github.com/josiezhangruo/say-less
 
 ---
 
